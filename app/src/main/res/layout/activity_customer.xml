@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".CustomerActivity"
+    android:background="@drawable/backround">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_centerInParent="true"
+        android:layout_gravity="center"
+        android:layout_margin="24dp"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="23dp"
+        android:layout_marginEnd="23dp"
+        android:layout_marginBottom="25dp"
+        android:backgroundTint="@android:color/white"
+        android:clipToPadding="false"
+        android:elevation="6dp"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:paddingTop="32dp"
+        android:paddingBottom="32dp">
+
+    </LinearLayout>
+
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/list"
+        android:layout_width="350dp"
+        android:layout_height="40dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="50dp"
+        app:cardCornerRadius="30dp"
+        app:cardBackgroundColor="#F4DEBE"
+        >
+
+        <TextView
+            android:id="@+id/textView5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="5dp"
+            android:text="Search..."
+            android:textSize="18dp" />
+
+        <ImageView
+            android:id="@+id/imageView7"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:srcCompat="@android:drawable/ic_menu_search"
+            android:layout_marginLeft="300dp"/>
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/customer"
+        android:layout_width="170dp"
+        android:layout_height="25dp"
+        android:layout_below="@+id/list"
+        android:layout_marginTop="10dp"
+        app:cardCornerRadius="20dp"
+        android:layout_marginLeft="30dp"
+        android:backgroundTint="#E9B17A"
+
+        >
+
+        <ImageView
+            android:id="@+id/imageView5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:srcCompat="@android:drawable/ic_menu_search"
+            android:layout_marginLeft="300dp"
+           />
+
+        <TextView
+            android:id="@+id/textView6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Customer List"
+            android:layout_marginLeft="30dp"
+            android:layout_marginTop="2dp"/>
+
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/list1"
+        android:layout_width="350dp"
+        android:layout_height="100dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="200dp"
+        app:cardCornerRadius="15dp"
+        >
+
+        <ImageView
+            android:id="@+id/imageView2"
+            android:layout_width="63dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="18dp"
+            app:srcCompat="@drawable/user" />
+
+        <TextView
+            android:id="@+id/textView2"
+            android:layout_width="271dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="80dp"
+            android:textStyle="bold"
+            android:text="          SITI NURUL QISTI\nEmail: sitinurulqist@mail.com\nNo HP: 0812-3456-7890\nAlamat: Jl. Melati No. 12, Bandung\nTanggal Daftar: 1 Agustus 2025" />
+    </androidx.cardview.widget.CardView>
+
+
+
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/list2"
+        android:layout_width="350dp"
+        android:layout_height="100dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:layout_below="@+id/list1"
+        app:cardCornerRadius="15dp"
+        >
+
+        <ImageView
+            android:id="@+id/imageView3"
+            android:layout_width="63dp"
+            android:layout_height="50dp"
+            app:srcCompat="@drawable/user"
+            android:layout_marginTop="18dp"/>
+
+        <TextView
+            android:id="@+id/textView3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:text="          KISTI\nEmail: kistif@mail.com\nNo HP: 0857-6543-2109\nAlamat: Jl. Mawar No. 7, Jakarta\nTanggal Daftar: 2 Agustus 2025"
+            android:layout_marginLeft="80dp"/>
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/list3"
+        android:layout_width="350dp"
+        android:layout_height="100dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:layout_below="@+id/list2"
+        app:cardCornerRadius="15dp"
+        >
+
+        <ImageView
+            android:id="@+id/imageView4"
+            android:layout_width="63dp"
+            android:layout_height="50dp"
+            app:srcCompat="@drawable/user"
+            android:layout_marginTop="18dp"
+
+            />
+
+        <TextView
+            android:id="@+id/textView4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:text="          INTAN NURAINI\nEmail: siti.nur@mail.com\nNo HP: 0821-3344-7788\nAlamat: Jl. Kenanga, Surabaya\nTanggal Daftar: 3 Agustus 2025"
+            android:layout_marginLeft="80dp"/>
+    </androidx.cardview.widget.CardView>
+
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/plus"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_below="@+id/list3"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="70dp"
+        app:cardBackgroundColor="#885E46"
+        app:cardCornerRadius="30dp" >
+
+        <ImageView
+            android:id="@+id/imageView6"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            app:srcCompat="@android:drawable/ic_menu_add" />
+    </androidx.cardview.widget.CardView>
+
+</RelativeLayout>
